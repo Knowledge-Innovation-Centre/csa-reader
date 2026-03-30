@@ -629,7 +629,7 @@ loadFromHash(); // honour any hash present on load
 </html>
 """
 
-with open('index.html', 'w', encoding='utf-8') as f:
+with open('built/index.html', 'w', encoding='utf-8') as f:
     f.write(HTML)
 
 print(f"Written: index.html  ({len(HTML.encode())//1024} KB)")
